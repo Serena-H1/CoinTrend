@@ -47,4 +47,4 @@ fun getCoinsWithMarketDataList() = listOf(
     expectedCoinWithMarketDataSol,
 )
 
-val expectedException = TestException("Ciao")
+val expectedException = TestException("Test Exception")
